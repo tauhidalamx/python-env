@@ -1,0 +1,10 @@
+password = input("Enter your password: ")
+if len(password) < 6:
+    strength = "Weak"
+elif len(password) >= 6 and len(password) < 10:
+    strength = "Moderate"
+else:
+    strength = "Strong"
+
+    
+print("Password strength:", strength)
