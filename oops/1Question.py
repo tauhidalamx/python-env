@@ -24,5 +24,5 @@ my_electric_car.start_engine()  # Output: The Tesla Model S's electric engine ha
 my_second_car = Car("Honda", "Civic")
 
 print(my_second_car.brand)  # Output: Honda
-print(my_second_car.model)  # Output: Civic
+print(my_second_car.model)  # Output: C   ivic
 my_second_car.start_engine()  # Output: The Honda Civic's engine has started.
